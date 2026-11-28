@@ -1,0 +1,11 @@
+# Ignore everything by default (world saves, jars, logs, .env, docker-compose)
+*
+
+# Allow directories so git can traverse into world folders
+!*/
+
+# Track only packwiz manifests and metadata
+!pack.toml
+!index.toml
+!*.pw.toml
+!.gitignore
