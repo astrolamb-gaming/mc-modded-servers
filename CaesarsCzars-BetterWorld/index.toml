@@ -1,6 +1,258 @@
 hash-format = "sha256"
 
 [[files]]
+file = "..env.swp"
+hash = "507569ff704e621f4f621c1e13997adce7be3092ab07737a9bb2154f728a1d2f"
+
+[[files]]
+file = ".env"
+hash = "c44a8d59ee987a7b235bb4a23b113b5a2cc9ec5b23a36133b6ebe99ae023b8bb"
+
+[[files]]
+file = ".fabric-manifest.json"
+hash = "3bfcaa4742e91b4ebf5dda0c629e99b96a63c410fe4c0227af4ad663c2da9046"
+
+[[files]]
+file = ".fabric/processedMods/mixinextras-0.5.5-cd81fe35163f5828.jar"
+hash = "5da883dc4bfb16e4ceca3f16d8c4ad937bdfb1ce337ed5ba15472d4d81dd6242"
+
+[[files]]
+file = ".fabric/server/26.3-server.jar"
+hash = "d052f14d7a173734fba553711e5b570162e2f2a313267ee31a21b975a679be64"
+
+[[files]]
+file = ".fabric/server/fabric-loader-server-0.20.1-minecraft-26.3.jar"
+hash = "9a7ee5dba4f686e36e3d905ee9a3ac038f371119afa3d4cf5a926b58f20c6276"
+
+[[files]]
+file = ".install-fabric.env"
+hash = "bfd3eef7d51be0961cd980466fc25aaf28c2e4cea5ae9c28cd5f1e291d5c210a"
+
+[[files]]
+file = ".install-vanilla.env"
+hash = "e5975e5afa9d53a986a9a415ccec84fec522ddfaf8189c24e30069156867aee3"
+
+[[files]]
+file = ".rcon-cli.env"
+hash = "ce88f90ed4e47ca338eadd851a9f60f1058d104b3225311b6bf2c8a7017f826e"
+
+[[files]]
+file = ".rcon-cli.yaml"
+hash = "c1820fcba256cd07048699db5414a809904c62302f25853e5106ce22a19ae90e"
+
+[[files]]
+file = ".vanilla-manifest.json"
+hash = "ea940aa2912b77b0bb94d03398f64ff5b21ecc0e07780a7bbdc4c11439490dab"
+
+[[files]]
+file = "banned-ips.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "banned-players.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "eula.txt"
+hash = "e1861702c63a706a50fcc350097ada4be7b150f924cca947431020d443994bff"
+
+[[files]]
+file = "fabric-server-mc.26.3-loader.0.20.1-launcher.1.1.2.jar"
+hash = "70446947655b4f8f286aba896aa4c19a255e8ca8a730636ef2a6017ae4415d95"
+
+[[files]]
+file = "libraries/at/yawk/lz4/lz4-java/1.10.1/lz4-java-1.10.1.jar"
+hash = "a58a84c4271e50df4c96ed916ccb7e48a869f8ed9cdcda1ad5d3d4c33b0214a3"
+
+[[files]]
+file = "libraries/com/azure/azure-json/1.4.0/azure-json-1.4.0.jar"
+hash = "c50bc998cd1a6c689f8644b51c206217bf2da09d5b949e777490a60290cc3a0d"
+
+[[files]]
+file = "libraries/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar"
+hash = "b29ba9bce041e6ea822203d5b5a692660c87551241510ebc76eedffe684844c7"
+
+[[files]]
+file = "libraries/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar"
+hash = "2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f"
+
+[[files]]
+file = "libraries/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar"
+hash = "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb"
+
+[[files]]
+file = "libraries/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.jar"
+hash = "dc573e1fca4fd5454f4a5fd3d7da2df03002876a4175bafc14a95980dd7713b3"
+
+[[files]]
+file = "libraries/com/microsoft/azure/msal4j/1.24.1/msal4j-1.24.1.jar"
+hash = "12e62f79d1a71d176a41c168c0587f8167f0add99b78f006f39595bd7242aebe"
+
+[[files]]
+file = "libraries/com/mojang/authlib/10.0.77/authlib-10.0.77.jar"
+hash = "521672866582633a412c82171d3cfa416ecaccdf05a43baf809c16f9aec07068"
+
+[[files]]
+file = "libraries/com/mojang/brigadier/1.3.11/brigadier-1.3.11.jar"
+hash = "9d09cf4819de83dfcd38bcb212d5f2227131791cef3abbfca3321d6fb2b9a64d"
+
+[[files]]
+file = "libraries/com/mojang/datafixerupper/10.0.21/datafixerupper-10.0.21.jar"
+hash = "3547cb1da8993fb7ebd42494d0e78997d2cfbe90c421f5efd022863e6909941e"
+
+[[files]]
+file = "libraries/com/mojang/jtracy/1.14.38/jtracy-1.14.38.jar"
+hash = "721bff502a9664d689d781ab7bfed19330606c2e1ef6b8e4d59fba67e7e765da"
+
+[[files]]
+file = "libraries/com/mojang/logging/1.7.12/logging-1.7.12.jar"
+hash = "3c7ac9742fa98c773275379eb1046c048b5d2ee989152a8c69e7ba696c3f8538"
+
+[[files]]
+file = "libraries/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar"
+hash = "df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72"
+
+[[files]]
+file = "libraries/io/netty/netty-buffer/4.2.16.Final/netty-buffer-4.2.16.Final.jar"
+hash = "cc36ae9fbd0b03fe755eb4eb4424ca53b59cfd297d7fd47d49e5b1059beded6c"
+
+[[files]]
+file = "libraries/io/netty/netty-codec-base/4.2.16.Final/netty-codec-base-4.2.16.Final.jar"
+hash = "feb410225938d9970de6b624a0c031d079804fa5cc5e1ec6e9298f16db5998a7"
+
+[[files]]
+file = "libraries/io/netty/netty-codec-compression/4.2.16.Final/netty-codec-compression-4.2.16.Final.jar"
+hash = "13c8565414dd2115281303ef4ad1f7cc69bd7771d8d12c7d2fb31307dff26d11"
+
+[[files]]
+file = "libraries/io/netty/netty-codec-http/4.2.16.Final/netty-codec-http-4.2.16.Final.jar"
+hash = "0d16f981de8d0d304a2ab1a81f0a674892089fbaa8a583100aebb4a5b00456ec"
+
+[[files]]
+file = "libraries/io/netty/netty-common/4.2.16.Final/netty-common-4.2.16.Final.jar"
+hash = "9825ee68a0dc4cd2b53e2f532502401b2211bad9b77e8b04882d9e64487283ff"
+
+[[files]]
+file = "libraries/io/netty/netty-handler/4.2.16.Final/netty-handler-4.2.16.Final.jar"
+hash = "a259ca496da05ac1981f95cd856211f894a328056a6129e9cd70dbbd5df401f7"
+
+[[files]]
+file = "libraries/io/netty/netty-resolver/4.2.16.Final/netty-resolver-4.2.16.Final.jar"
+hash = "c9eca6a99036485cf1d186b4a6a595b0a54c53808319ee03924270eae04c32bb"
+
+[[files]]
+file = "libraries/io/netty/netty-transport-classes-epoll/4.2.16.Final/netty-transport-classes-epoll-4.2.16.Final.jar"
+hash = "9f2b53210db9c8d24e787ed43f3896aaf30d686ed270c7afbb29ab6330c6aa23"
+
+[[files]]
+file = "libraries/io/netty/netty-transport-classes-kqueue/4.2.16.Final/netty-transport-classes-kqueue-4.2.16.Final.jar"
+hash = "6599b495f69420cb240ab0a1aa60a19a2df3bc72791729170e0993727637a689"
+
+[[files]]
+file = "libraries/io/netty/netty-transport-native-epoll/4.2.16.Final/netty-transport-native-epoll-4.2.16.Final-linux-aarch_64.jar"
+hash = "212cc7d81390e31b580a1fb91b6c8d963b43e762ed072c555e2b09ad4476e928"
+
+[[files]]
+file = "libraries/io/netty/netty-transport-native-epoll/4.2.16.Final/netty-transport-native-epoll-4.2.16.Final-linux-x86_64.jar"
+hash = "2e00548e731948881d0c73ee79d2ead759254e750929406a1d595484758f0267"
+
+[[files]]
+file = "libraries/io/netty/netty-transport-native-kqueue/4.2.16.Final/netty-transport-native-kqueue-4.2.16.Final-osx-aarch_64.jar"
+hash = "796c503f7a80217177bd315f6448263134ee0f9042627d5fd698c760bcf99c8c"
+
+[[files]]
+file = "libraries/io/netty/netty-transport-native-kqueue/4.2.16.Final/netty-transport-native-kqueue-4.2.16.Final-osx-x86_64.jar"
+hash = "05a09a4ab51f488f0c22f42ccce6c06935afbfac51173fae44170465aa072828"
+
+[[files]]
+file = "libraries/io/netty/netty-transport-native-unix-common/4.2.16.Final/netty-transport-native-unix-common-4.2.16.Final.jar"
+hash = "41ca8fe192083d17917be7ddcecded4da4fc1db1d1656d03d0bcb14e2f431155"
+
+[[files]]
+file = "libraries/io/netty/netty-transport/4.2.16.Final/netty-transport-4.2.16.Final.jar"
+hash = "cfa3f654caff906653385f4b7ddaa539d795b78f5711a622482b17d2b73484c0"
+
+[[files]]
+file = "libraries/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar"
+hash = "9094ae67d01d0ad246f886f11ad557fc2e79c72cbf3feed83e1512a8ae90a74a"
+
+[[files]]
+file = "libraries/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+hash = "d0c5a082e07410aaff9de7ab196aa6b4236002870f9ba3ad5c1260fcce5110ad"
+
+[[files]]
+file = "libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+hash = "03f0065023bfc3045d71bfb99872451d9ad5a0800a5a0dac34ab8c7d5c134f5d"
+
+[[files]]
+file = "libraries/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar"
+hash = "b7e3d46c87bad2eb409b0e704916bcd81206168e357312dfddd0e253679cd9e0"
+
+[[files]]
+file = "libraries/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar"
+hash = "b3a9408e7c51e08ef0e3bfcc08f443f6ec0f6191ba8cd7c18d53d2b22e5bdbc0"
+
+[[files]]
+file = "libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar"
+hash = "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28"
+
+[[files]]
+file = "libraries/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar"
+hash = "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4"
+
+[[files]]
+file = "libraries/org/apache/logging/log4j/log4j-api/2.26.0/log4j-api-2.26.0.jar"
+hash = "820de7bbaf430eaf2e3e5ccb92f23e2085797c5ac4d4f7fc6c8b660fbefa1dbc"
+
+[[files]]
+file = "libraries/org/apache/logging/log4j/log4j-core/2.26.0/log4j-core-2.26.0.jar"
+hash = "406bb3132c47a5d322e5c571feb0787ca84496469f346eb51f1ef2ee45499902"
+
+[[files]]
+file = "libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.26.0/log4j-slf4j2-impl-2.26.0.jar"
+hash = "cfc1bddbd39e684b698ae968291d8a3b3a55ee0ec2ef3d3ea5c2336a9e151598"
+
+[[files]]
+file = "libraries/org/joml/joml/1.10.9/joml-1.10.9.jar"
+hash = "feca4db853371704338621c120acc5cc32300d8af635fa42414b6213301e216b"
+
+[[files]]
+file = "libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar"
+hash = "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab"
+
+[[files]]
+file = "libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+hash = "dede75a21306b65974ecd8f87114ff6970f09fb794157a4ca09ab25c888c2bfc"
+
+[[files]]
+file = "libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+hash = "6d0abefb7cbf972ea16edb37ec14835372505063a45f976ab7ea889ed9497895"
+
+[[files]]
+file = "libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+hash = "3dfb0d5b6a106cd40b5b250e39935fbf2f927f4477546a5369a3ac609cf0506b"
+
+[[files]]
+file = "libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+hash = "1bb99d091fba2597dc6d51193e9bbcf0d8447e7ed96bd8f0198b18152f09655c"
+
+[[files]]
+file = "libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+hash = "ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb"
+
+[[files]]
+file = "libraries/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar"
+hash = "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832"
+
+[[files]]
+file = "logs/2026-11-28-1.log.gz"
+hash = "6fc1804325fc9eabac28b74b1b1e43012e94b408276be4146ce71b06e7ea28a3"
+
+[[files]]
+file = "logs/latest.log"
+hash = "10a351765b93c5e15b85d382499ac637fbce4e9db63fba9e16f3743ccae37b67"
+
+[[files]]
 file = "mods/bclib.pw.toml"
 hash = "548fdaaa714e91e8f5ee7f525e6ac3bb303018958314f65b74406b27de2d21df"
 metafile = true
@@ -69,3 +321,119 @@ metafile = true
 file = "mods/worldweaver.pw.toml"
 hash = "91fbb5e6e48e4d56a7e4ba2f20231e7923b14f19f5802e835e20e2735b1794b8"
 metafile = true
+
+[[files]]
+file = "ops.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "server.properties"
+hash = "10d7cb3e87513361862481170cf227a619bf0b70b120d2935a249a790627056d"
+
+[[files]]
+file = "usercache.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "versions/26.3/server-26.3.jar"
+hash = "a362163eec5d1612d520772bc16e5b39c09e3b234fdc045f56bf544284ee8ae6"
+
+[[files]]
+file = "whitelist.json"
+hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+
+[[files]]
+file = "world/data/minecraft/custom_boss_events.dat"
+hash = "49937c8cea10110c1a760809c5537145cbdabc5405c8c456563e750c4cf592e0"
+
+[[files]]
+file = "world/data/minecraft/game_rules.dat"
+hash = "0c44dc794c7be674ffc4e696d985ab892d51142ca9de43717becf35f5f57950c"
+
+[[files]]
+file = "world/data/minecraft/random_sequences.dat"
+hash = "0d502afda02dcf2bef50b26843587ecf24a1f83f7e2440aa0741b1f8fe3fea47"
+
+[[files]]
+file = "world/data/minecraft/scheduled_events.dat"
+hash = "4543a703f62511ab2e87b4416073044a96c47fbfc1597f122ccd0521d7f36c3e"
+
+[[files]]
+file = "world/data/minecraft/scoreboard.dat"
+hash = "49937c8cea10110c1a760809c5537145cbdabc5405c8c456563e750c4cf592e0"
+
+[[files]]
+file = "world/data/minecraft/stopwatches.dat"
+hash = "884dd1cac468fc6c15da5e2a66d5aea26e1aac35c8e2b0c3bd58695f600451ba"
+
+[[files]]
+file = "world/data/minecraft/weather.dat"
+hash = "83453c55624bc9258dab6198f35474486f6915bda6a3d8421053396c433c00e2"
+
+[[files]]
+file = "world/data/minecraft/world_clocks.dat"
+hash = "543450e6082e48691f68d04649d41c31543ba30a2d1db2f2216331efb7d79e4d"
+
+[[files]]
+file = "world/data/minecraft/world_gen_settings.dat"
+hash = "4f8fcca1aff396d349d3443c463c0909e91cfcef726316ac906db68c7b750761"
+
+[[files]]
+file = "world/dimensions/minecraft/overworld/data/minecraft/chunk_tickets.dat"
+hash = "49937c8cea10110c1a760809c5537145cbdabc5405c8c456563e750c4cf592e0"
+
+[[files]]
+file = "world/dimensions/minecraft/overworld/data/minecraft/raids.dat"
+hash = "5a55f153b4e449b4ebdee03cdaae15d7f1762d8bde09f22ded944cc81bf3f6db"
+
+[[files]]
+file = "world/dimensions/minecraft/overworld/data/minecraft/world_border.dat"
+hash = "8779c464cec6a2f385881650b6e60bf8a0d3081c45a43fd44feddc575e193433"
+
+[[files]]
+file = "world/dimensions/minecraft/overworld/region/r.-1.0.mca"
+hash = "cfcd7cb0a84dd15f012a3512c0500cf84973f2f30d7099df53a85366df58a097"
+
+[[files]]
+file = "world/dimensions/minecraft/overworld/region/r.-2.0.mca"
+hash = "da18eb02da11d0d35c514902b24fdac57dd0669e80a5eeeec9532e408441f0cf"
+
+[[files]]
+file = "world/dimensions/minecraft/the_end/data/minecraft/chunk_tickets.dat"
+hash = "49937c8cea10110c1a760809c5537145cbdabc5405c8c456563e750c4cf592e0"
+
+[[files]]
+file = "world/dimensions/minecraft/the_end/data/minecraft/ender_dragon_fight.dat"
+hash = "fee9bcee10f1186ebb4c703f81e715da48b202806db686b78ddc50038b99047e"
+
+[[files]]
+file = "world/dimensions/minecraft/the_end/data/minecraft/raids.dat"
+hash = "5a55f153b4e449b4ebdee03cdaae15d7f1762d8bde09f22ded944cc81bf3f6db"
+
+[[files]]
+file = "world/dimensions/minecraft/the_end/data/minecraft/world_border.dat"
+hash = "8779c464cec6a2f385881650b6e60bf8a0d3081c45a43fd44feddc575e193433"
+
+[[files]]
+file = "world/dimensions/minecraft/the_nether/data/minecraft/chunk_tickets.dat"
+hash = "49937c8cea10110c1a760809c5537145cbdabc5405c8c456563e750c4cf592e0"
+
+[[files]]
+file = "world/dimensions/minecraft/the_nether/data/minecraft/raids.dat"
+hash = "5a55f153b4e449b4ebdee03cdaae15d7f1762d8bde09f22ded944cc81bf3f6db"
+
+[[files]]
+file = "world/dimensions/minecraft/the_nether/data/minecraft/world_border.dat"
+hash = "8779c464cec6a2f385881650b6e60bf8a0d3081c45a43fd44feddc575e193433"
+
+[[files]]
+file = "world/level.dat"
+hash = "a38374aa842ca81a9f29ee99aaf94dccd65a6478b8fe4e6e9b24ab202b990a85"
+
+[[files]]
+file = "world/level.dat_old"
+hash = "914250d90c462c36127b054f47030b5303174f8411cc9fad7fdbc81302dd68fd"
+
+[[files]]
+file = "world/session.lock"
+hash = "51643361c79ecaef25a8de802de24f570ba25d9c2df1d22d94fade11b4f466cc"
