@@ -1,0 +1,13 @@
+name = "BetterNether"
+filename = "better-nether-26.302.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a5e3f32a68dfb32a9ebcd6142e509689470cd75f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9705363
+project-id = 311377

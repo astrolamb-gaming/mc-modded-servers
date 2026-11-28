@@ -1,0 +1,13 @@
+name = "Tech Reborn"
+filename = "TechReborn-6.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1d11e12543693e63d46f561969f826859b5ae225"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9793300
+project-id = 233564

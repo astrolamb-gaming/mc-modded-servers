@@ -1,0 +1,13 @@
+name = "Biomes O' Plenty"
+filename = "BiomesOPlenty-fabric-26.3-26.3.0.0.18.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e876935948fa19e35a72e49841c6aea901774a9a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9804671
+project-id = 220318

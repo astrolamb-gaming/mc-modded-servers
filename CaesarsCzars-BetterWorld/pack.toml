@@ -1,0 +1,13 @@
+name = "CaesarsCzars-BetterWorld"
+author = "Astro"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b47ad48898a3cb3a076834243cb5a242526f93b43e8bc3c62d4a7fa49e5f403e"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
