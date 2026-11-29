@@ -270,7 +270,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
+hash = "ffe2652f6e4e1d4fa941543fefe7a79f4ce5b5a50c199eff0c9e333d04cc29a6"
 metafile = true
 
 [[files]]
@@ -315,7 +315,7 @@ metafile = true
 
 [[files]]
 file = "mods/worldweaver.pw.toml"
-hash = "440b39919d97d7cd51ed7dd5120df18756a96bc6b1772f64e1f5de6d29fe760e"
+hash = "91fbb5e6e48e4d56a7e4ba2f20231e7923b14f19f5802e835e20e2735b1794b8"
 metafile = true
 
 [[files]]
