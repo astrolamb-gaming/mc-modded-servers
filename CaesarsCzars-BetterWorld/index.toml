@@ -9,12 +9,16 @@ file = ".install-vanilla.env"
 hash = "e5975e5afa9d53a986a9a415ccec84fec522ddfaf8189c24e30069156867aee3"
 
 [[files]]
+file = ".maven/maven.packwiz.infra.link-link.infra.packwiz-packwiz-installer.xml"
+hash = "07655d0c38744d77ea62d247199d9b39a35ee03358be99adbcdccd03016c1206"
+
+[[files]]
 file = ".rcon-cli.env"
-hash = "07465f2097c831efdca6e1bb4acf04f69da074b3969df38ac7540a50c21f439c"
+hash = "eec24d6b89f8d0266fe22f3f7e3ed2625ca4c19925ebffba0b0392343c56e40b"
 
 [[files]]
 file = ".rcon-cli.yaml"
-hash = "e71b3ea188dedae02caab588590fe73254f377a6f0b1be6ebfca340519f401da"
+hash = "fbda160170a8a52780bcfce1f1280bd092928e0389aaa01c31aaaad3ba775d4c"
 
 [[files]]
 file = "mods/bclib.pw.toml"
