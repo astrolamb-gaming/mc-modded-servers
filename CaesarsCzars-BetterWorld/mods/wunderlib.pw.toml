@@ -1,0 +1,13 @@
+name = "WunderLib"
+filename = "wunderlib-26.302.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8O0Adq7w/versions/oLEMfos8/wunderlib-26.302.0.jar"
+hash-format = "sha512"
+hash = "dafaab928fca1f362f254caa2de7f3c869c90ebde9301335db7f432a62e6e3b6d22e94bd95c2d96432da06d741bb960bd6035e354085e1c51bace823df6d126b"
+
+[update]
+[update.modrinth]
+mod-id = "8O0Adq7w"
+version = "oLEMfos8"
