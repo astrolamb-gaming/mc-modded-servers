@@ -14,11 +14,11 @@ hash = "07655d0c38744d77ea62d247199d9b39a35ee03358be99adbcdccd03016c1206"
 
 [[files]]
 file = ".rcon-cli.env"
-hash = "44669dd33a387851b5ec5655b2e1bf584ab0e901004285eae447a408fe48d2f6"
+hash = "9f8aa8991cdd3513301f48a849dc56c3cb7e37049b572b26e7f17095983c3b41"
 
 [[files]]
 file = ".rcon-cli.yaml"
-hash = "23887ffe28faabf6e21250ff84870742d67004400594644324d3109372fea24b"
+hash = "37ae134603a2e90159c94ea8023875e94b9e6abc8a038fb87899fe3041d7bbf3"
 
 [[files]]
 file = "mods/bclib.pw.toml"
