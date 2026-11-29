@@ -1,11 +1,2 @@
 hash-format = "sha256"
-
-[[files]]
-file = "mods/fabric-api.pw.toml"
-hash = "d8561ff9c3bd2eeb7bb8121241f126c33725734719dcb4973bedeb97750260f8"
-metafile = true
-
-[[files]]
-file = "mods/worldweaver.pw.toml"
-hash = "440b39919d97d7cd51ed7dd5120df18756a96bc6b1772f64e1f5de6d29fe760e"
-metafile = true
+files = []
