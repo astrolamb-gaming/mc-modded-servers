@@ -1,0 +1,13 @@
+name = "Villager Recruits: Village Expansion"
+filename = "village_recruits-1.0.7.93TC-215.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "592ccc6545a9aa87dcdc2a59782d6677ae2236d3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9912088
+project-id = 1517986

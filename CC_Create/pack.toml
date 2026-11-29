@@ -1,0 +1,13 @@
+name = "CC_Create"
+author = "Astro"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "536dc2b0f836393aa1b512517d2c78ea51dc750efd47398811884f4d2e50d082"
+
+[versions]
+forge = "47.4.29"
+minecraft = "1.20.1"

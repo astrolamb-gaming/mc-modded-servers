@@ -1,0 +1,26 @@
+hash-format = "sha256"
+
+[[files]]
+file = "create-ultimate-selection.pw.toml"
+hash = "773df70bad7e1412ae97b3183f86667f32c979eaf9d92f0559f79bd4ca92fafc"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "9d7971a7af2ff4a96a0e5aede76f9cf8dc978da601e2754f79d6ec8631125bb9"
+metafile = true
+
+[[files]]
+file = "mods/recruits.pw.toml"
+hash = "67d1d671f8246b013531c0991e2c3a97453667533252642c9daa55dda5a166d6"
+metafile = true
+
+[[files]]
+file = "mods/villager-recruits-village-expansion.pw.toml"
+hash = "57de91116de6ae2463b76822c030ee1fac2b57448e5b84dadf083cb869d33e78"
+metafile = true
+
+[[files]]
+file = "mods/workers.pw.toml"
+hash = "ab42a961d8ff197cc348768196d9405d4fda85f093aa5789f67019bedd44d6d5"
+metafile = true
