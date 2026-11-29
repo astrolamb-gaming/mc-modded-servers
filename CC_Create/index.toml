@@ -24,3 +24,11 @@ metafile = true
 file = "mods/villager-workers.pw.toml"
 hash = "1e6f8625f4cf3731cd8e6bf2e71e2716e15a0337603c5030a01ff598d3ca7bab"
 metafile = true
+
+[[files]]
+file = "run.bat"
+hash = "6a27492a1a3985449f8f4018da320498dc47ec3b8222498813eddd5f0f159f2f"
+
+[[files]]
+file = "run.sh"
+hash = "f63ea57d9143be3d6affb28a83c2f335f1b1cd9c2ea4601284793dfe05c9a9bb"
