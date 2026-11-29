@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "..env.swp"
-hash = "507569ff704e621f4f621c1e13997adce7be3092ab07737a9bb2154f728a1d2f"
-
-[[files]]
 file = ".env"
 hash = "c44a8d59ee987a7b235bb4a23b113b5a2cc9ec5b23a36133b6ebe99ae023b8bb"
 
