@@ -3,11 +3,11 @@ filename = "village_recruits-1.0.7.93TC-215.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "592ccc6545a9aa87dcdc2a59782d6677ae2236d3"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/mkSW0fEr/versions/st1Zw8S8/village_recruits-1.0.7.93TC-215.jar"
+hash-format = "sha512"
+hash = "8f72eeb3e2e4734a67c33f70a3599671574d65286a67edd81c99350299adb48022586f91eccc970a38c73d09cd2b8f49e1727c21be83c79c6097e32b3d0ef65e"
 
 [update]
-[update.curseforge]
-file-id = 9912088
-project-id = 1517986
+[update.modrinth]
+mod-id = "mkSW0fEr"
+version = "st1Zw8S8"
