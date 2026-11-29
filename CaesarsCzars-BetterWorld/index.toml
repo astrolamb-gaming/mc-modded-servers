@@ -1,26 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".install-fabric.env"
-hash = "bfd3eef7d51be0961cd980466fc25aaf28c2e4cea5ae9c28cd5f1e291d5c210a"
-
-[[files]]
-file = ".install-vanilla.env"
-hash = "e5975e5afa9d53a986a9a415ccec84fec522ddfaf8189c24e30069156867aee3"
-
-[[files]]
-file = ".maven/maven.packwiz.infra.link-link.infra.packwiz-packwiz-installer.xml"
-hash = "07655d0c38744d77ea62d247199d9b39a35ee03358be99adbcdccd03016c1206"
-
-[[files]]
-file = ".rcon-cli.env"
-hash = "dd75849ce4c5f026548c263ed4f9f0cf3694bc61710d6abd3ec3d841322a6f1a"
-
-[[files]]
-file = ".rcon-cli.yaml"
-hash = "28a404aa7e80187cbba893776147d708a20fb6c482a3dcddbe510fec5c6bf195"
-
-[[files]]
 file = "mods/bclib.pw.toml"
 hash = "fae3406c549fc1a6d422b419c06c2bab319e6831a30b1a0482e85b5b28271255"
 metafile = true
