@@ -1,30 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/reborncore/misc.cfg"
-hash = "a0cbeca6dec02dc81faf60028f9401a4e4bd86d9656679eac4937482399cafac"
-
-[[files]]
-file = "config/techreborn/generators.cfg"
-hash = "888cbb04b71984769e7984b05e0210c03b85b4c809dddc06d2f61e4291575912"
-
-[[files]]
-file = "config/techreborn/items.cfg"
-hash = "87e83bdf22c5d4a40782ad89b8f52fb4b1f344db631f54528ec28cb94138b3dc"
-
-[[files]]
-file = "config/techreborn/machines.cfg"
-hash = "d17fc22c4e7daa5cfcc182b668be85ac9a44f634beda03fd3e9da77b19edc673"
-
-[[files]]
-file = "config/techreborn/misc.cfg"
-hash = "9f0e62fdeb4fb378663ae40b4450bcb5c0f3ca9d6bdfcb9a8ef8422ca5c766a7"
-
-[[files]]
-file = "config/techreborn/world.cfg"
-hash = "f3c681d64d22c54901a33e1abd3c8b92395a7349b5a4fa7e16b72c13899e523a"
-
-[[files]]
 file = "mods/bclib.pw.toml"
 hash = "fae3406c549fc1a6d422b419c06c2bab319e6831a30b1a0482e85b5b28271255"
 metafile = true
