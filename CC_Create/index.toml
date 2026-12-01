@@ -9,8 +9,16 @@ file = "config/createaddition-common.toml"
 hash = "1d28b40d466308be422d511bcd662b26807a9616144055591ccabb53b42fad92"
 
 [[files]]
+file = "config/ferritecore-mixin.toml"
+hash = "e3ca99e0f233e3bcf8b6762a85b1139f716bf96644318fe9cb022c270461b287"
+
+[[files]]
 file = "config/fml.toml"
 hash = "05f17e0700fdaf30b09f732d3a4e2bbe7011a319930b4ca86b4c630885cff7ab"
+
+[[files]]
+file = "config/modernfix-common.toml"
+hash = "d40a0510a5eaf56e3c48e881348d7d826c5a1f61aa29b69cf0fc33dd96d6fdcd"
 
 [[files]]
 file = "config/recruits-client.toml"
@@ -67,21 +75,6 @@ metafile = true
 [[files]]
 file = "mods/radium.pw.toml"
 hash = "bbdd40b650286973d44b1931d4b8c4bcc02b02f2c5583545709347503bd13057"
-metafile = true
-
-[[files]]
-file = "mods/villager-recruits-village-expansion.pw.toml"
-hash = "06036d92a9fb324c661943de901bb8be42ca01a81c0f6641fb18d91d695d744d"
-metafile = true
-
-[[files]]
-file = "mods/villager-recruits.pw.toml"
-hash = "d5f4503ebad66eef05027dd7e158d21276a0ec7ea49343a4e60b793b43f4bf07"
-metafile = true
-
-[[files]]
-file = "mods/villager-workers.pw.toml"
-hash = "1e6f8625f4cf3731cd8e6bf2e71e2716e15a0337603c5030a01ff598d3ca7bab"
 metafile = true
 
 [[files]]
