@@ -63,8 +63,23 @@ hash = "e6d1f36e9e0193fe410d136e0cda8a7f6dbbc809c0644f06a601bddf5b38a395"
 metafile = true
 
 [[files]]
+file = "mods/emi.pw.toml"
+hash = "724ef5d1976e623bccf155159410708893b16fb1f35911ab7911ef6f047552ad"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "902bac905b93271f02bd0951a22bac06a3da24f5c237fcaeb469e14a7679e508"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "3800e75f8e663c44bb5714d3400d0edfb751163494eaf1db05b57ebd7af46e93"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "97a0aa0bfbad2bc5ae3e3454033df72c54b0e3ad45b95ecde451804a77a9eb0b"
 metafile = true
 
 [[files]]
@@ -76,255 +91,3 @@ metafile = true
 file = "mods/radium.pw.toml"
 hash = "bbdd40b650286973d44b1931d4b8c4bcc02b02f2c5583545709347503bd13057"
 metafile = true
-
-[[files]]
-file = "run.bat"
-hash = "6a27492a1a3985449f8f4018da320498dc47ec3b8222498813eddd5f0f159f2f"
-
-[[files]]
-file = "run.sh"
-hash = "f63ea57d9143be3d6affb28a83c2f335f1b1cd9c2ea4601284793dfe05c9a9bb"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_animal_pen.nbt"
-hash = "34cc15298ae74270dc98f597f8f72904a589dbfc6a52ab43f0dc44ec44ce8d42"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_armorer.nbt"
-hash = "118038e862085aa31161f997a029a7312a95bb6805a3015844e520cbeae5e69c"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_big_house_1.nbt"
-hash = "5d86b4bbe8ecfed374415b7a219f5c90e98bb0e0fb625efdc8e009b42b84dbc5"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_butcher.nbt"
-hash = "ed8b5b84506e03223c899c3379637359de3651817206045d65ce62a8d5bdb202"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_cartographer.nbt"
-hash = "96a308e38f9c290693619994ed2db8d2ffd8e12369b75f87dbabbe02b173e301"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_farmer.nbt"
-hash = "946259379f6c56f93a69ff466b7cc2237697f6be4fd41d946309f0daa08af503"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_fisher.nbt"
-hash = "d144ed21caf84fd15d8966af5806859c3e17ebc215aae1093902b7b95bca0b8b"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_fletcher.nbt"
-hash = "6bc7856e7df4feca1f81b9f14e9586cca97cf4e49c861a48c18c225649bdb645"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_gate.nbt"
-hash = "7db919b8e5a56da0aa06e770743ca941f683e23a23325970f8e83444e56ee041"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_guard_station.nbt"
-hash = "98297c0eec6309fc937fd2ba5d1edd5d30c42413454c0e09dc4cb9c7f97c3c4e"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_house_1.nbt"
-hash = "df97b8f2f2cf4b871ba156430c19eb387f766d5d2f49dcfd11cf49509d48c90a"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_house_2.nbt"
-hash = "f63d95dbe4c47d3438ce07df9d8c148a3053c89d81d58ad062af3f1e3ea2107a"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_kitchen.nbt"
-hash = "0a3ffad555c564e0b12b9ecdf643db8ad7882de48faa79fe572f474a5269bb68"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_leatherworker.nbt"
-hash = "31a6d451f3dbdaa973e3e221fb24a9b7ca3bd4b597af7d9041faaabcd896c303"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_library.nbt"
-hash = "d5f0fea6f28b67569bf78cae80ffc1295b3d003ea4871c55960db3ffaa1b0ddb"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_market.nbt"
-hash = "268e4e60e8948984c778fe8734a822c6879c9d903092cdf6154402f23b23c91c"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_mason.nbt"
-hash = "e10d9e4366c52c65ada15d040007b4ef0801660efc65ce34e79674dc39224b7c"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_medium_house_1.nbt"
-hash = "7713de24832d6c13c7fa702e892aaff09081c8f94891d64319d2dbf8f2988132"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_medium_house_2.nbt"
-hash = "6ae992b8aecbcfb8cc68268815e1eb6437ecb1cf137d778a0980a51220bf3286"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_noble_house_1.nbt"
-hash = "2b62a3305901c35e25fc8f869e0319d752f7eec7fca5b558561d85bd169125ba"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_noble_house_2.nbt"
-hash = "6d046849262b2eb2ddc85cae377a6736eaa78c42b22b86f7c77c7273c6e37f49"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_noble_hut_1.nbt"
-hash = "01e9b3017ca7e49bcfce121d6a870f6a6eb00a753e50f8ecefd48743fd8e8515"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_pyramid.nbt"
-hash = "87347ad8572c3a4667d437886bd3402632d97dc88554123e20fc99b74a605464"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_shepherd.nbt"
-hash = "639b95d97c69d2944feff8c36593ae4193fea0323ecdd254e3f3f32a7052212c"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_small_smith.nbt"
-hash = "aa0cc5fb7948f93c14d1994c12c9f71faeefb08a135b7708fb746353ebe35f16"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_smith.nbt"
-hash = "ee4041400b05084e3f1cac77d024c8495d790e8b26f35e8bfb6c20bcbdd5ee70"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_stable.nbt"
-hash = "42f9fb400ff168ef03782880e3874bef6d1c960ace71482fb0a0151772f27545"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_storage.nbt"
-hash = "cff55954d2c2ff52c987e2754c89564a11b67448e8950b300f7ab8518ee4d3d2"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_temple.nbt"
-hash = "a4c24a38f79eb9f6a1c8926261a35ce72d1b9e34f9354ce651341499849154fc"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_tool_smith.nbt"
-hash = "b686bd3d43564d55a483194284eb4ba56fe6c775372c8303a6e76f9cf57421c0"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_tower.nbt"
-hash = "77854b0c0fe940fb34f2d605b2159416b14150c8cdd17b126f41fbfa9c84b65f"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_wall.nbt"
-hash = "e8cb5c6754a3e158853516d39c6b9fde09b087276eee7d46279a5bd15be3e5c1"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_wall_stairs.nbt"
-hash = "4048998c87e8d2a98455846e8784480b8d91c5e4a7cee6b20f8ee720f7767365"
-
-[[files]]
-file = "workers/scan/vanilla/desert/desert_well.nbt"
-hash = "9f00591abace505c4ca28ccdc606e2f1659e9161fce93595932f08798e54a516"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_animal_pen.nbt"
-hash = "bf3aff4dc04a08199d01d65c55a02e1912d04f8006507a977629eb90184876b0"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_armorer.nbt"
-hash = "1dd5b7bbd616023fad21280d261afc853f5f13897486fdacc6ab9fcaa0d6ac00"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_butcher.nbt"
-hash = "ae660ae050fea6c420f13d55a37bdfbbdf935d3e9d04e103361b4820b028f39f"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_cartographer.nbt"
-hash = "526af284a31f7ed95595f3b19875127bc93f67f4f9ccd7d72dfb8f15e2bf2121"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_farmer.nbt"
-hash = "266f702911ab42057c2bb8ccd28cc814026bb6a903a0d2e967df1464f5a24e1c"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_fisher.nbt"
-hash = "a61eb820e9b05681680ed540af9e03f9db8eba4417370429e6ce4a0ac5da9908"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_fletcher.nbt"
-hash = "3719539cc60a707ae0b38cf983b5a0025593ca1a6acc2a9c912d38f542620513"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_house_1.nbt"
-hash = "01c6b0e99d1910306b6d91b5f23ec213df79cdbdfbad2d4da2cb69d61bcce077"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_house_2.nbt"
-hash = "75a1e98e13da26d14c51f591150d39439374c6e38ea2719c5e0232d0c90539c0"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_house_big.nbt"
-hash = "5f6d5b5ba22018bb6f04498c70f96e4c1f2707c884bcd576934ee56e98f100e7"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_house_medium_1.nbt"
-hash = "feaafe558d81a54fdd0e421c40a9729a7830ec995ef53e74154927d06a363d63"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_house_medium_2.nbt"
-hash = "f07b3bcad8cdad07ba47f5540649c80771598ff8d4bf239b39ea81059966e802"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_kitchen.nbt"
-hash = "d84a4404bee9853a7b015b0a6ce55bf999770e884dc09dcd53cbe54d4c8a2a06"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_leatherworker.nbt"
-hash = "cbb49bbf5bfd046de3ebd135b81ef62b9b34bb4a573f67d06c0ccfb4cd3363d7"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_liberary.nbt"
-hash = "49723253a7231aa346a6e7a4440fe6c2c319daaafc8a6ccd430e13557f6e6268"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_market.nbt"
-hash = "bb1c5d639e94502d48d03e338fa8a8cdb58c2f2192e4e6f7b8e15bbcff89c568"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_mason.nbt"
-hash = "dd780d0b337f5de41b083fc9589da79e1261dd111901daf73d627645de36d775"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_player_house.nbt"
-hash = "30e629a66627a021f10a409d92f94cd2b76ba403dea59b390e9fcc82ce434598"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_shepherd.nbt"
-hash = "6ef4826a685ea0684f93db787f460818a47a9ca673620d185933c2e617d934ac"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_smith.nbt"
-hash = "c36a247516e74024f0e8c95ece960e162e948ffb435c29e5ef21e0db96bcf7d2"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_stable.nbt"
-hash = "5afcd7a3e23b865cfe486c8e822bdfea49ea114f723046801859b34c94e1a17f"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_storage.nbt"
-hash = "2d7816ada075e7bf52f983284cb073c9a7f15193630e7d7f02635439a0219200"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_temple.nbt"
-hash = "dba98553a4fffcdd9b11be09a5aa75ff9decc9b2ce425ddf20dee7577e68e3c8"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_tool_smith.nbt"
-hash = "2d723fe4bf22f7bb02193b2b8f47c23390dbdee73096fcce7a80748694951076"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_wall.nbt"
-hash = "ae79f6c5e1da3073154d28836699f3031c8f3fa601df79abef13e51de23429fa"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_wall_stairs.nbt"
-hash = "de7ee77fdf581786dc6e9b18e75659b5654edbb7e381619cb53b5b539e8ff825"
-
-[[files]]
-file = "workers/scan/vanilla/plains/plains_well.nbt"
-hash = "1bcb401bbda2a7ac0ac3968928d9fb5d0adbfd4ea504fc71a24783d4be4d2a00"
