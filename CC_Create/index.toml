@@ -81,11 +81,6 @@ hash = "66bf2a2a06e915ebc25324b342fa9702c8cdd31783abb25e0a8322c94d562cbf"
 metafile = true
 
 [[files]]
-file = "mods/create-vintage-improvements.pw.toml"
-hash = "b162f7efb710763b3e8518f0c20f1e655795bc41570731a6e336baed41ec2105"
-metafile = true
-
-[[files]]
 file = "mods/create-wells.pw.toml"
 hash = "1a1fbf2d0c9e15d1a8edde093d60da77a6bd35492ce10a19e6cf4183e76f9c44"
 metafile = true
