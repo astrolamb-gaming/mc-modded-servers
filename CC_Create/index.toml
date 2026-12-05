@@ -1,56 +1,94 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/create-common.toml"
-hash = "6c0f6254798808bce8079a1cfafe4d6c082cead42c51d1e3121f3580f8a44eca"
+file = "mods/architectury-api.pw.toml"
+hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
+metafile = true
 
 [[files]]
-file = "config/createaddition-common.toml"
-hash = "1d28b40d466308be422d511bcd662b26807a9616144055591ccabb53b42fad92"
+file = "mods/create-additions-synthetics.pw.toml"
+hash = "7d9f1de3c07cf59a59718ff6462d7e3b035e4e9f25a48a2cb6910afd13ee6f33"
+metafile = true
 
 [[files]]
-file = "config/ferritecore-mixin.toml"
-hash = "e3ca99e0f233e3bcf8b6762a85b1139f716bf96644318fe9cb022c270461b287"
+file = "mods/create-basic-additions.pw.toml"
+hash = "7b21949e53c6a5cf05fbe6d0f10e5917b605829a44bf8e9a68046dc061c724fa"
+metafile = true
 
 [[files]]
-file = "config/fml.toml"
-hash = "05f17e0700fdaf30b09f732d3a4e2bbe7011a319930b4ca86b4c630885cff7ab"
+file = "mods/create-connected.pw.toml"
+hash = "d74c24dc8f27226c5aafecf82718dbc03f261d4ddbc2008ba388120a152753bb"
+metafile = true
 
 [[files]]
-file = "config/modernfix-common.toml"
-hash = "d40a0510a5eaf56e3c48e881348d7d826c5a1f61aa29b69cf0fc33dd96d6fdcd"
+file = "mods/create-deep-dark.pw.toml"
+hash = "4c9f2947a9919899f83c19b75f8d4f4c96dde73028d19dd14fa67d2268d64c07"
+metafile = true
 
 [[files]]
-file = "config/recruits-client.toml"
-hash = "144c2ec2643b74ca7895301f8b589e48dea3888bc41f266b6af1afdcc1f9092e"
+file = "mods/create-deepslate-processing.pw.toml"
+hash = "7e8108e3d5c2b2c5ea478ec85e1f2403b3503c1e3e3262a1b653ab8e2ca7623b"
+metafile = true
 
 [[files]]
-file = "config/village_recruits/building.toml"
-hash = "e4b1cc402477352d889fcf9c35ee272347f2e8f5079d6ac62b0c011e965b676e"
+file = "mods/create-few-more-recipes.pw.toml"
+hash = "c9109c33d29d2f7156c9b08416d2d8efef0365e8be675f58a36b53b714962f93"
+metafile = true
 
 [[files]]
-file = "config/village_recruits/economy.toml"
-hash = "a218abd4fbf0543295769ef6e7d778c4ef5d2a4587c6e7bb63b8c2a17f25098a"
+file = "mods/create-molten-rocks.pw.toml"
+hash = "7ccf52f09e3a3cd94ed4c5b96748d1661336c74cc2ff5d955aaf6916ebec3968"
+metafile = true
 
 [[files]]
-file = "config/village_recruits/general.toml"
-hash = "80f04f7854ef47515fb2eea9c02d526c2e7aee4bb9ac80b0c83ac129911d8fef"
+file = "mods/create-more-conveyor.pw.toml"
+hash = "f070b0da87a9462808b7188c84c9c62cb78f9768afbb64116dfeddb50c73cbc9"
+metafile = true
 
 [[files]]
-file = "config/village_recruits/military.toml"
-hash = "05959bc59c9abe388baae7e214313521cc4f0c5feaa165a8b1358648c0e0ad77"
+file = "mods/create-pneumatic-equipment.pw.toml"
+hash = "f2e9822afaa8ddf68d09c4bfa9c6536fc21f5706ead3f8fa122e07fcaf45ddb8"
+metafile = true
 
 [[files]]
-file = "config/village_recruits/politics.toml"
-hash = "7ddc98c841ba66ef5078f034c6803beb9b601a82823aee304b9227a8b793d17e"
+file = "mods/create-power-chip.pw.toml"
+hash = "3bc96a676760ab27b1eac5b7d29352c57f3cd5f7fecd639a09e770da4705ee21"
+metafile = true
 
 [[files]]
-file = "config/village_recruits/sky.toml"
-hash = "69f13468ca72fb2bf15112d1bc6c21a0d72a603028d4e06b08872590bf28038c"
+file = "mods/create-propulsion.pw.toml"
+hash = "b6edf645c174173abb72cef12c2dcfb402f449fdba515a55310e52c04d56ffe5"
+metafile = true
 
 [[files]]
-file = "config/village_recruits/technology.toml"
-hash = "2d678df833fdcd0eb0ddf19b41e2f972f436bcd363ee19fa2f591d099d9fa78b"
+file = "mods/create-rubberworks.pw.toml"
+hash = "54e34acf0d1086a532075c440d73dc0139a6ae9fc8549535013cf57c8aa6f3d4"
+metafile = true
+
+[[files]]
+file = "mods/create-solar-powered.pw.toml"
+hash = "39c90d91117034115b7e62139a92abf650fe6c3895c22532fc105bc6f48466fa"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-powered.pw.toml"
+hash = "7c6556eda0bfce636b21b971b1e08878a2c35b840bebcd81e504e5f685b40f02"
+metafile = true
+
+[[files]]
+file = "mods/create-tfmg.pw.toml"
+hash = "66bf2a2a06e915ebc25324b342fa9702c8cdd31783abb25e0a8322c94d562cbf"
+metafile = true
+
+[[files]]
+file = "mods/create-vintage-improvements.pw.toml"
+hash = "b162f7efb710763b3e8518f0c20f1e655795bc41570731a6e336baed41ec2105"
+metafile = true
+
+[[files]]
+file = "mods/create-wells.pw.toml"
+hash = "1a1fbf2d0c9e15d1a8edde093d60da77a6bd35492ce10a19e6cf4183e76f9c44"
+metafile = true
 
 [[files]]
 file = "mods/create.pw.toml"
@@ -63,8 +101,18 @@ hash = "e6d1f36e9e0193fe410d136e0cda8a7f6dbbc809c0644f06a601bddf5b38a395"
 metafile = true
 
 [[files]]
+file = "mods/createnuclear.pw.toml"
+hash = "482e5437c41e384f3f88cc253372582e20c97a35905ede05e413fdb57b067016"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "724ef5d1976e623bccf155159410708893b16fb1f35911ab7911ef6f047552ad"
+metafile = true
+
+[[files]]
+file = "mods/escalated.pw.toml"
+hash = "998b8b054badc82168945dc17d76f9ffc50351e8b41883fc5f9e89baf437ed2b"
 metafile = true
 
 [[files]]
@@ -88,6 +136,16 @@ hash = "e67b43824f485b624ab18d922f87678b31cd09039bb35846f265c9a139033565"
 metafile = true
 
 [[files]]
+file = "mods/power-grid.pw.toml"
+hash = "c5eb3a7714fae722024e80c6e752a8a7362c9e2ee86564a4074deb03346ff099"
+metafile = true
+
+[[files]]
 file = "mods/radium.pw.toml"
 hash = "bbdd40b650286973d44b1931d4b8c4bcc02b02f2c5583545709347503bd13057"
+metafile = true
+
+[[files]]
+file = "mods/valkyrien-skies.pw.toml"
+hash = "380bacc16e7736fc791bfd34ab38684d69642a93b80da0543cd06b7cee8a36d0"
 metafile = true

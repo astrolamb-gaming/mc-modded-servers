@@ -1,0 +1,13 @@
+name = "Create: Power chip"
+filename = "powerchip-2.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xjCy9IA8/versions/L8ZSwRz0/powerchip-2.1.2.jar"
+hash-format = "sha512"
+hash = "7522b94f28d8caa9a4dbc15ca620c8426946df5db50ef0de594f3536f8798940bd5fd5996d12070613cafa4fa14184fefc5888f9612d266515f5230fad0012d4"
+
+[update]
+[update.modrinth]
+mod-id = "xjCy9IA8"
+version = "L8ZSwRz0"

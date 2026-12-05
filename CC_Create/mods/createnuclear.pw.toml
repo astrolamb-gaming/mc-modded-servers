@@ -1,0 +1,13 @@
+name = "Create Nuclear"
+filename = "createnuclear-1.20.1-2.0.2-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z611fdf7/versions/w5YuGu86/createnuclear-1.20.1-2.0.2-forge.jar"
+hash-format = "sha512"
+hash = "e25aa56881ef29220202e05941f30b360e93529724bbfd9e15cdedb93e0a9f2fa27b4d3f938af165171976c98089e245030b14b3608eed6fec95eb9080897cad"
+
+[update]
+[update.modrinth]
+mod-id = "z611fdf7"
+version = "w5YuGu86"

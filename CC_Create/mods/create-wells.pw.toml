@@ -1,0 +1,13 @@
+name = "Create Wells"
+filename = "create_wells-3.4.1-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PNcaol17/versions/8PUKP41A/create_wells-3.4.1-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "95c3c13705edcc0881a30da96f66f89164fbed520ae50c333e8bbf9c93e31f1e09fce2adc44ab5b6d23707dbb04798d71e81007d1448c13d8136c4b6e219d73c"
+
+[update]
+[update.modrinth]
+mod-id = "PNcaol17"
+version = "8PUKP41A"

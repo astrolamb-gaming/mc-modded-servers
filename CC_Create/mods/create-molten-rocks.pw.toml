@@ -1,0 +1,13 @@
+name = "Create: Molten Rocks"
+filename = "create_molten_rocks_mod-1.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xcUWIxOY/versions/MltUjO45/create_molten_rocks_mod-1.0.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "5c96ddd80f0b6c1f7a2eafc8013439877d70f62d4c7a2240dc9d3021785ea362b6c916e1dbcf09f362e00defc53c63552c622a484fa71b168745da8cf29d544f"
+
+[update]
+[update.modrinth]
+mod-id = "xcUWIxOY"
+version = "MltUjO45"

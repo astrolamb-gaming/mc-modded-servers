@@ -1,0 +1,13 @@
+name = "Create Additions & Synthetics"
+filename = "create_additions_synthetics-3.4.7b-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NiaSKgRm/versions/jcBkN2lr/create_additions_synthetics-3.4.7b-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "d2695a6c988181609d806f3d5e2675547ee519a1fc5513f2ae9b933b6f33f697c0f9aae5d1470a9332e6ffbb11442a5d114c99661f697e48a81d6ca6300879dc"
+
+[update]
+[update.modrinth]
+mod-id = "NiaSKgRm"
+version = "jcBkN2lr"

@@ -1,0 +1,13 @@
+name = "Create: Deepslate Processing"
+filename = "create_deepslate_processing-2.0.1+forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eV1eX9u6/versions/gV4duWTb/create_deepslate_processing-2.0.1%2Bforge-1.20.1.jar"
+hash-format = "sha512"
+hash = "c46e41ea9ae61755cf2ee67b50882dfa89aca5bbc1c03eb89d07403eb98c578d5a672010caf75b046ea941558eb02a7ddaccb4526eaf5f46e2dd39e24058ff41"
+
+[update]
+[update.modrinth]
+mod-id = "eV1eX9u6"
+version = "gV4duWTb"

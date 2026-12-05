@@ -1,0 +1,13 @@
+name = "Create: Few More Recipes"
+filename = "Create Few More Recipes 1.2.0-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LL90W5sb/versions/czngHJ1f/Create%20Few%20More%20Recipes%201.2.0-1.20.1.jar"
+hash-format = "sha512"
+hash = "c6f3fcdef11515c7874dd21cbff5d368ee4c3e866c09e694dc03b467b661c213fa5d25afd4006997ac3584ade83b5051a0e5eee8a82d6b4b868d3ee75c46858b"
+
+[update]
+[update.modrinth]
+mod-id = "LL90W5sb"
+version = "czngHJ1f"
