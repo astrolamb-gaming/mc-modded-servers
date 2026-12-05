@@ -11,11 +11,6 @@ hash = "7d9f1de3c07cf59a59718ff6462d7e3b035e4e9f25a48a2cb6910afd13ee6f33"
 metafile = true
 
 [[files]]
-file = "mods/create-basic-additions.pw.toml"
-hash = "7b21949e53c6a5cf05fbe6d0f10e5917b605829a44bf8e9a68046dc061c724fa"
-metafile = true
-
-[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "d74c24dc8f27226c5aafecf82718dbc03f261d4ddbc2008ba388120a152753bb"
 metafile = true
