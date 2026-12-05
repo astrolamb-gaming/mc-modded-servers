@@ -21,11 +21,6 @@ hash = "4c9f2947a9919899f83c19b75f8d4f4c96dde73028d19dd14fa67d2268d64c07"
 metafile = true
 
 [[files]]
-file = "mods/create-deepslate-processing.pw.toml"
-hash = "7e8108e3d5c2b2c5ea478ec85e1f2403b3503c1e3e3262a1b653ab8e2ca7623b"
-metafile = true
-
-[[files]]
 file = "mods/create-few-more-recipes.pw.toml"
 hash = "c9109c33d29d2f7156c9b08416d2d8efef0365e8be675f58a36b53b714962f93"
 metafile = true
