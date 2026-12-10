@@ -150,11 +150,6 @@ hash = "97a0aa0bfbad2bc5ae3e3454033df72c54b0e3ad45b95ecde451804a77a9eb0b"
 metafile = true
 
 [[files]]
-file = "mods/modernfix.pw.toml"
-hash = "e67b43824f485b624ab18d922f87678b31cd09039bb35846f265c9a139033565"
-metafile = true
-
-[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "c5eb3a7714fae722024e80c6e752a8a7362c9e2ee86564a4074deb03346ff099"
 metafile = true
