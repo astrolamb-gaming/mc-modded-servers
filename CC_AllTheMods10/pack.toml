@@ -1,0 +1,13 @@
+name = "ATM10AERO"
+author = "ATM Team"
+version = "0.8.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8e7886421f6968f5558132d9d5d5f9628c50cb50e6c2c9f3bf2105c81d16aae1"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.250"
